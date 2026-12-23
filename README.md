@@ -1,21 +1,53 @@
-# 💫 About Me:
-Hello, and welcome to my GitHub profile! I'm a junior/trainee Java developer currently studying at the Information Technology Department of the Polish-Japanese Academy of Information Technology. I'm passionate about hard work, creativity, and continuous learning. My IT journey started in high school, and since then, I've been honing my programming and management skills to solve real-world problems.<br>I take pride in doing quality work and always strive to exceed expectations. With an inquisitive mindset, I'm always looking to learn new technologies, programming languages, and methodologies to enhance my skills and capabilities.
+<img src="assets/header.svg" alt="Andrii Korovai, full-stack software engineer: Java, Spring Boot, React, TypeScript" width="100%">
 
+I'm a full-stack engineer in Warsaw, strongest on the backend. I build Java services and third-party integrations at **Strategy** (formerly MicroStrategy), and I work on the React and TypeScript side too.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/.aktey) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/andriikorovai) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/andrii-korovai) 
+**[LinkedIn](https://www.linkedin.com/in/andrii-korovai)**
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=akorovai&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=akorovai&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=akorovai&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Experience
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=akorovai&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**Software Engineer, Strategy** · February 2025 to present
 
----
-[![](https://visitcount.itsvg.in/api?id=akorovai&icon=5&color=0)](https://visitcount.itsvg.in)
+- Build backend features and third-party integrations, plus some of the UI, for Strategy People and Strategy Education.
+- Develop the Java backend of Workstation Documentation, which collects data about project objects and exports it.
+- Fix bugs and refactor older React and TypeScript code.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Volunteer Developer, Fundacja Głos Młodych**
+
+- Built OutDry, the online store described below.
+
+## Projects
+
+### [OutDry](https://github.com/akorovai/outdry) [![CI](https://github.com/akorovai/outdry/actions/workflows/ci.yml/badge.svg)](https://github.com/akorovai/outdry/actions/workflows/ci.yml)
+
+An online store for outdoor clothing: catalogue with filters, cart, orders, wishlist, reviews and an admin side. It has 38 REST endpoints, JWT login with refresh tokens, and more than 140 backend tests.
+
+`Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Azure Blob Storage` `React` `TypeScript` `Kubernetes`
+
+### [Pastebin](https://github.com/akorovai/pastebin) [![CI](https://github.com/akorovai/pastebin/actions/workflows/ci.yml/badge.svg)](https://github.com/akorovai/pastebin/actions/workflows/ci.yml)
+
+Text sharing through short links that expire, split into six Spring services. Links come from a pool prepared in Redis, so creating a post doesn't wait for one. Expired posts are cleaned up through Kafka.
+
+`Java 21` `Spring Cloud` `PostgreSQL` `Redis` `Kafka` `Amazon S3` `Kubernetes`
+
+### [E-commerce microservices](https://github.com/akorovai/e-commerce-application)
+
+Customers, products, orders, payments and notifications as separate services. Orders and payments send email notifications through Kafka, and Zipkin traces requests across services.
+
+`Java 17` `Spring Cloud` `Kafka` `PostgreSQL` `MongoDB` `Keycloak` `Zipkin`
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Backend** | Java 17/21, Spring Boot, Spring Security, Spring Cloud, JPA/Hibernate, MyBatis |
+| **Data and messaging** | PostgreSQL, MS SQL Server, MongoDB, Redis, Kafka, Flyway |
+| **Frontend** | React, TypeScript, JavaScript |
+| **Testing and delivery** | JUnit, Mockito, Docker, Kubernetes, Jenkins, GitHub Actions |
+| **AI tooling** | Claude Code, MCP, AI agents, spec-driven development |
+
+## Education and languages
+
+**B.Eng. in Computer Science (databases)**, Polish-Japanese Academy of Information Technology, 2021 to 2025
+
+English B2 · Polish B2 · Ukrainian and Russian native
